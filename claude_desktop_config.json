@@ -21,6 +21,13 @@
         "-y",
         "@modelcontextprotocol/server-fetch"
       ]
+    },
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp@latest"],
+      "env": {
+        "TAVILY_API_KEY": "tvly-PASTE_YOUR_TAVILY_KEY_HERE"
+      }
     }
   }
 }
